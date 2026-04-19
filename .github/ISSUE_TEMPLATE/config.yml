@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 使用讨论 · Usage Discussion
+    url: https://github.com/binghe1980/ai-dev-studio/discussions
+    about: 想交流使用经验、分享作品?来 Discussions
+  - name: 📚 查看文档 · View Documentation
+    url: https://github.com/binghe1980/ai-dev-studio#readme
+    about: 查看 README 和使用说明

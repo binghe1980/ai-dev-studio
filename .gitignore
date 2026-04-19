@@ -1,0 +1,73 @@
+# ═══════════════════════════════════════════
+# AI 产品开发工作室 · .gitignore
+# ═══════════════════════════════════════════
+
+# ── 用户运行产生的文档(这些是每个用户项目的私有内容,不应提交到仓库)──
+docs/*
+!docs/.gitkeep
+
+outputs/dev-package/*
+!outputs/dev-package/.gitkeep
+
+# ── 操作系统生成的文件 ──
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / 编辑器 ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+*.sublime-project
+*.sublime-workspace
+
+# ── Node.js / npm(如果未来加入任何 Node 工具)──
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+.yarn/
+package-lock.json
+yarn.lock
+
+# ── Python(如果未来加入脚本)──
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+venv/
+.venv/
+
+# ── 日志文件 ──
+*.log
+logs/
+
+# ── 临时文件 ──
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ── 环境变量 ──
+.env
+.env.local
+.env.*.local
+
+# ── Claude Code 本地缓存 ──
+.claude/cache/
+.claude/sessions/
+.claude/logs/
+
+# ── 测试产出 ──
+test-output/
+coverage/

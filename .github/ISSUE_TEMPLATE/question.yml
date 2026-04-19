@@ -1,0 +1,44 @@
+name: ❓ 提问 · Ask a Question
+description: 不确定怎么用、文档看不懂、想找个人讨论?来这里问
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ **在提问前请先:**
+        - 看一眼 [README](https://github.com/binghe1980/ai-dev-studio#readme) 里的常见问题(FAQ)板块
+        - 搜一下 [Issues](https://github.com/binghe1980/ai-dev-studio/issues) 看看有没有人问过同样的问题
+        
+        如果没有,放心大胆地问。**这个项目面向的就是小白用户,你的问题不会太傻。**
+        
+        Before asking, please check the FAQ in README and search existing Issues. **No question is too basic — this project is designed for beginners.**
+
+  - type: textarea
+    id: question
+    attributes:
+      label: ❓ 你的问题 · Your Question
+      description: 详细描述你的问题。越具体越容易得到准确回答。
+      placeholder: 例如:我在阶段一 AI 问了我一堆关于「数据字段」的问题,我不知道该怎么回答,可以跳过吗?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 📍 你目前在哪一步 · Where Are You Now?
+      description: 告诉我们你的进度,这样能更精准地帮你
+      placeholder: 已经完成了阶段零,正在阶段一。
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: 🔍 你已经尝试了什么 · What Have You Tried?
+      description: 不用写得太复杂,告诉我们你大概看了哪里
+      placeholder: 看过 README 但没找到答案,也输入了 ~help 但还是不太明白。
+
+  - type: input
+    id: version
+    attributes:
+      label: 📦 工作室版本 · Studio Version
+      placeholder: v3.0

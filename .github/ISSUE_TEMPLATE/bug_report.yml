@@ -1,0 +1,97 @@
+name: 🐛 Bug 报告 · Bug Report
+description: 使用中发现 AI 行为不符合预期、文档格式有误、流程卡住等
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢报告 Bug!请尽可能详细填写以下内容,这能帮助我们更快定位问题。
+        
+        Thanks for reporting a bug! Please fill in as much detail as possible.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 🔍 Bug 描述 · Bug Description
+      description: 简单说明发生了什么
+      placeholder: 例如:我在阶段二输入 ~architect 后,AI 没有进行前置审查,直接开始了技术选型。
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 📍 发生在哪个阶段 · Which Stage
+      description: 选择 Bug 出现的阶段
+      options:
+        - 阶段零 · 项目初始化
+        - 阶段一 · 需求分析(~analyze)
+        - 阶段二 · 技术架构(~architect)
+        - 阶段三 · UI 设计(~design)
+        - 阶段四 · 开发规划(~plan)
+        - 阶段五 · 交付打包(~deliver)
+        - 执行阶段 · Execution Phase(~debug / ~verify / ~skip)
+        - 其他 · Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 🔁 复现步骤 · How to Reproduce
+      description: 一步一步描述怎么才能出现这个问题
+      placeholder: |
+        1. 启动 Claude Code
+        2. 对 AI 说「我想做一个记账 APP」
+        3. 输入 ~analyze
+        4. AI 的回复是……
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: ✅ 期望的行为 · Expected Behavior
+      description: 你期待 AI 应该怎么回应?
+      placeholder: 例如:AI 应该先读取 project-config.md 并做前置审查,然后再开始对话。
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: ❌ 实际的行为 · Actual Behavior
+      description: AI 实际的回复是什么?如果能贴 AI 的回复原文最好
+      placeholder: 把 AI 的回复原文贴在这里
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 📦 工作室版本 · Studio Version
+      description: 你用的是哪个版本的工作室?
+      placeholder: v3.0
+    validations:
+      required: true
+
+  - type: input
+    id: claude-version
+    attributes:
+      label: 🤖 Claude Code 版本 · Claude Code Version
+      description: 在终端输入 `claude --version` 能看到
+      placeholder: "例如:1.0.x"
+
+  - type: input
+    id: os
+    attributes:
+      label: 💻 操作系统 · Operating System
+      description: macOS / Windows / Linux
+      placeholder: macOS 14.2
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 📝 补充信息 · Additional Context
+      description: 任何其他可能有帮助的信息(截图、文档内容片段、尝试过的解决方法等)
