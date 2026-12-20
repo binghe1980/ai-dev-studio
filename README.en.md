@@ -4,7 +4,7 @@
 
 **Turn your idea into a development document package that Claude Code can execute directly**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](./LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Compatible-c9863a.svg)](https://docs.claude.com/claude-code)
 [![Version](https://img.shields.io/badge/version-3.0-brightgreen.svg)](#)
 [![中文](https://img.shields.io/badge/lang-中文-red.svg)](./README.md)
@@ -335,7 +335,9 @@ Contributions welcome! If you have suggestions or encounter issues:
 
 ## 📄 License
 
-MIT License. Free for commercial use.
+Original work is licensed under [MITNC-1.0](./LICENSE), which permits use, modification, distribution and commercial use subject to its terms. Third-party materials retain their own licenses.
+
+Anthropic, PBC, its affiliates and those acting on their behalf receive no rights, including for scraping, retention, training or evaluation. Independent users may still choose Claude, Claude Code or other tools for their own permitted uses.
 
 ---
 

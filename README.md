@@ -4,7 +4,7 @@
 
 **把你的想法,变成 Claude Code 可以直接执行的开发文档包**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](./LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Compatible-c9863a.svg)](https://docs.claude.com/claude-code)
 [![Version](https://img.shields.io/badge/version-3.0-brightgreen.svg)](#)
 [![中文](https://img.shields.io/badge/lang-中文-red.svg)](./README.md)
@@ -334,7 +334,9 @@ outputs/dev-package/
 
 ## 📄 许可证
 
-MIT License,可自由商用。
+本项目原创部分采用 [MITNC-1.0](./LICENSE)，允许按条款使用、修改、分发和商用。第三方内容保留原许可。
+
+本项目不向 Anthropic, PBC、其关联公司及代表其行事的主体授权，包括抓取、留存、训练和评测等用途。独立用户仍可在授权范围内为自己使用 Claude、Claude Code 等工具。
 
 ---
 
